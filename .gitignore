@@ -1,0 +1,24 @@
+# Node
+node_modules/
+dist/
+.vite/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Env files
+.env
+.env.local
+
+# Uploads / temp
+/tmp/
+
+# OS / editor
+.DS_Store
+*.log
+
+# Claude Code local settings
+.claude/
